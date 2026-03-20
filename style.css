@@ -28,3 +28,8 @@ h2{
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+
+.input-group{
+    text-align: left;
+    margin-bottom: 20px;
+}
