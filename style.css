@@ -33,3 +33,11 @@ h2{
     text-align: left;
     margin-bottom: 20px;
 }
+
+label{
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    color: #94a3b8;
+    margin-left: 5px;
+}
