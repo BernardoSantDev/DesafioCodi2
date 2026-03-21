@@ -14,4 +14,13 @@ function analisar(){
     const limite = salario * 0.3;
     const percentual = ((parcela/salario)*100).toFixed(1)
 
+    if(parcela<=limite){
+        box.className = "resultBox aprovado"
+        status.textContent = "✅ Empréstimo Aprovado!";
+        detalhes.textContent = `A parcela compromete ${percentual}% do salário.`;
+    } else {
+        box.className = "resultBox negado";
+        status.textContent = "❌ Empréstimo Negado";
+        detalhes.textContent = `A parcela de ${percentual}% excede o limite de 30%.`;
+    }
 }
