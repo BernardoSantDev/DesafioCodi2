@@ -49,5 +49,8 @@ Além dos requisitos básicos, apliquei melhorias visuais para uma experiência 
 2.  Certifique-se de que o `script.js` e o `style.css` estejam vinculados corretamente ao HTML.
 3.  Abra o `index.html` no navegador.
 
+<img width="1918" height="912" alt="Captura de tela 2026-03-20 231211" src="https://github.com/user-attachments/assets/446d1e1c-672b-4da4-b146-6eb67b580ed3" />
+
+
 ---
 **Projeto desenvolvido por Bernardo Silva Sant' Ana de Oliveira durante a jornada de aprendizado na Codi Academy. 🚀**
