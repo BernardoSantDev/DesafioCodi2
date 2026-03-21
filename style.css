@@ -106,4 +106,10 @@ button:active {
     margin: 0;
 }
 
+#detalhesText{
+    font-size: 0.9rem;
+    margin-top: 8px;
+    color: #94a3b8;
+}
+
 
