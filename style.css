@@ -86,3 +86,18 @@ button:hover{
 button:active {
     transform: translateY(0);
 }
+
+
+.result-box{
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.4s ease;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+
