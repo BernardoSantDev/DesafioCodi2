@@ -61,3 +61,19 @@ input:focus {
     box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); 
     transition: all 0.3s ease; 
 }
+
+
+button{
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
+    margin-top: 10px;
+}
