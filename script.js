@@ -5,6 +5,11 @@ function analisar(){
     const status = document.getElementById('statusText');
     const detalhes = document.getElementById('detalhesText');
 
+    if(isNaN(salario)|| isNaN(parcela)){
+        status.textContent = "Erro!";
+        detalhes.textContent = "Preencha os valores corretamente.";
+        return;
+    }
 
 
 }
