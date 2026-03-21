@@ -100,4 +100,10 @@ button:active {
     background: rgba(255, 255, 255, 0.02);
 }
 
+#statusText{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
 
