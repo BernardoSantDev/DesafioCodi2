@@ -11,5 +11,7 @@ function analisar(){
         return;
     }
 
+    const limite = salario * 0.3;
+    const percentual = ((parcela/salario)*100).toFixed(1)
 
 }
