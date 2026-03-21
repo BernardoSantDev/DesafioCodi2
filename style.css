@@ -77,3 +77,10 @@ button{
     box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
     margin-top: 10px;
 }
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.4);
+}
+
+
